@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.ET" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#0F9D58</item>
+        <item name="android:windowBackground">#F2F6F3</item>
+    </style>
+    <color name="ic_bg">#0F9D58</color>
+</resources>
